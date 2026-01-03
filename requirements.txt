@@ -1,0 +1,7 @@
+streamlit
+sentence-transformers
+transformers
+numpy
+fpdf
+beautifulsoup4
+requests
